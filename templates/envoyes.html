@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Plateforme d'envoi et de réception de documents comptables">
+    <meta name="author" content="Mulamba zoé"> 
+    <title>TRANSDOC - Messages Envoyés</title>
+    <link rel="stylesheet" href="/static/css/envoyes.css">
+</head>
+<body>
+    
+    <main class="page-envoyes">
+
+        <section class="titre-page">
+            <h2>Envoyer un document</h2>
+            <p>Sélectionnez un fichier, choisissez le destinataire et envoyez votre document.</p>
+        </section>
+
+        <section class="bloc-envoi">
+
+            <div class="zone-fichier">
+                <label class="titre-champ">1. Choisir un fichier</label>
+
+                <div class="drop-zone" id="dropZone">
+                    <div class="icone-upload">☁</div>
+                    <p>Glissez ou déposez votre fichier ici</p>
+                    <br>
+
+                    <button type="button" id="chooseFileBtn">
+                        Choisir un fichier
+                    </button>
+
+                    <input 
+                        type="file" 
+                        id="documentInput"
+                        name="document"
+                        accept=".pdf"
+                        hidden
+                        >
+                </div>
+
+                <div id="fileSummary" class="file-summary">
+                    Aucun fichier sélectionné.
+                </div>
+
+                <div class="infos-fichier">
+                    <span>Formats acceptés : PDF</span>
+                    <span>Taille maximale : 8 Mo</span>
+                </div>
+            </div>
+
+            <div class="zone-infos">
+                <label for="destinataireSelect" class="titre-champ">
+                    2. Destinataire
+                </label>
+
+                <select id="destinataireSelect">
+                    <option value="">Sélectionnez une institution ou une entreprise</option>
+                </select>
+
+                <label for="optionalMessage" class="titre-champ message-label">
+                    3. Objet ou Motif du document
+                </label>
+
+                <div class="message-box">
+                    <textarea 
+                        id="optionalMessage" 
+                        maxlength="250" 
+                        placeholder="Ajouter un message ou une note..."
+                    ></textarea>
+                    <span id="charCount">0/250</span>
+                </div>
+
+                <div class="actions-envoi">
+                    <button type="button" id="saveDraftBtn" class="btn-secondaire">
+                        Enregistrer comme brouillon
+                    </button>
+
+                    <button type="button" id="sendBtn" class="btn-principal">
+                        Envoyer
+                    </button>
+                </div>
+
+                <p id="statusMessage"></p>
+            </div>
+
+        </section>
+
+        <section class="anciens-envois">
+            <h2>Anciens envois</h2>
+            <p>Liste de vos documents envoyés récemment.</p>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Fichier</th>
+                        <th>Destinataire</th>
+                        <th>Date d'envoi</th>
+                        <th>Taille</th>
+                        <th>Statut</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+
+                <tbody id="sentMessagesTable">
+                </tbody>
+            </table>
+
+            <p id="noSentMessages" class="etat-vide"></p>
+        </section>
+
+    </main>
+
+    <script src="/static/js/envoyes.js"></script>
+</body>
+</html>

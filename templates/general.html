@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <meta name="description" content="Plateforme d'envoi et de réception de documents comptables">
+  <meta name="author" content="Mulamba zoé"> 
+  <title>TRANSDOC - Général</title>
+  <link rel="stylesheet" href="/static/css/general.css">
+  
+</head>
+<body>
+
+  <header>
+    <div class="logo">TRANSDOC</div>
+
+    <div class="search-bar">
+      <input type="text"
+       id="recherche" 
+       placeholder="Rechercher">
+    </div>
+
+    <div class="categorie-utilisateur" id="categorieUtilisateur">Chargement de la catégorie...</div>
+
+    <nav>
+      
+  <a onclick="chargerAccueil()">Accueil</a>
+  
+  <a onclick="chargerEnvoyes()">Envoie </a>
+  <a onclick="chargerRecus()">Reçus</a>
+  <a onclick="chargerBrouillons()">Brouillons</a>
+  <a onclick="chargerAide()">Aide</a>
+  <a onclick="chargerProfil()">Profil</a>
+    </nav>
+  </header>
+
+  <div class="cotegauche">
+    <aside>
+      <h3 id="titreListe">Chargement...</h3>
+      <ul id="listeUtilisateurs"></ul>
+      <p class="etat-vide" id="messageVide"></p>
+    </aside>
+
+    <main id="main-content"></main>
+  </div>
+
+  <script src="/static/js/general.js">  </script>
+
+</body>
+</html>

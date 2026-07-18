@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Plateforme d'envoi et de réception de documents comptables">
+    <meta name="author" content="Mulamba zoé"> 
+    <link rel="stylesheet" href="/static/css/accueil.css">
+    <title>TRANSDOC - Accueil</title>
+</head>
+<body>
+    <main class="page-accueil">
+
+    <section class="accueil-header">
+        <h2>Accueil</h2>
+        <p>Consultez rapidement vos documents envoyés et reçus.</p>
+    </section>
+
+    <section class="documents-card">
+
+        <div class="documents-tabs">
+            <button type="button" class="tab-btn active" data-filter="all">
+                Tous
+            </button>
+
+            <button type="button" class="tab-btn" data-filter="sent">
+                Envoyés
+            </button>
+
+            <button type="button" class="tab-btn" data-filter="received">
+                Reçus
+            </button>
+        </div>
+
+        <div class="documents-search">
+            <input 
+                type="text" 
+                id="homeSearchInput" 
+                placeholder="Rechercher un document..."
+            >
+        </div>
+
+        <div class="documents-table-wrapper">
+            <table class="documents-table">
+                <thead>
+                    <tr>
+                        <th>Fichier</th>
+                        <th>De / À</th>
+                        <th>Statut</th>
+                        <th>Date et heure</th>
+                        <th>Taille</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+
+                <tbody id="homeDocumentsTable">
+                </tbody>
+            </table>
+        </div>
+
+        <p id="homeEmptyMessage" class="etat-vide"></p>
+
+    </section>
+
+</main>
+
+<link rel="stylesheet" href="/static/css/accueil.css">
+<script src="/static/js/accueil.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,137 @@
+
+body {
+  
+  overflow-x: hidden;
+  margin: 0;
+  color: rgb(248, 248, 248);              /* texte beinge */
+  border-color: #0a1a2f;
+  font-family: "Times New Roman", Times, serif;
+  resize: none;
+  
+          } 
+
+#page1 { 
+          
+            background: linear-gradient(180deg, #0a1a2f, #122c4a);
+             height: 100vh; /* toute la hauteur de l’écran */
+            display: flex;/* met au centre*/
+            flex-direction: column;     /* h1 en haut, p en bas */
+            justify-content: center;/* centre verticalement */
+            align-items: center; /* centre horizontalement */
+             text-align: center;
+   }
+#page2{
+      background-image: url("/static/images/Image.jpg");
+      background-position: center;
+      background-size: cover; 
+    
+}
+#page2 img{
+  position: absolute;
+  transform: translate(-50%, -50%);
+
+}
+#rectangle1{
+   min-height: 120px;
+   min-width: 1800px;
+   background: linear-gradient(1deg, #0a1a2f, #122c4a);
+   
+   position: absolute;
+   border-radius: 0px;  
+   top: -5px;
+   right: -20px;
+   }
+   
+
+
+#rectangle2{
+     height: 120px;
+   width: 1800px;
+   color: rgb(247, 246, 244);
+   text-align: center;
+   font-size: 1.5rem;
+   background: linear-gradient(1deg, #0a1a2f, #122c4a);
+   position: absolute;
+   border-radius: 0px;
+   bottom: -20px;
+}
+#rectangle2 h4{
+  text-align: center;
+  margin-right: 930px;
+  margin-left: 520px;
+}
+   
+#form{
+  min-height: 380px;
+  min-width: 0px;
+background:#e4d9c5b3;
+box-shadow:1px -3px 20px 1px #010009;
+text-align: center;
+margin: 150px auto ;
+border: 3.5px solid #021f4633 ;
+border-radius: 20px ;
+padding: 10px;
+}
+#form h3{
+  color: #010009;
+}
+
+#col input{
+  border: 3.5PX solid #021f461c;
+border-radius: 20PX;
+height: 30px;
+width: 250px;
+padding: 5px;
+margin-bottom: 9px;
+resize: none;
+
+}
+input{
+  resize: none;
+}
+#form a,
+button{
+  height: 40px;
+  border: 2.5px solid rgb(33 81 192 / 37%);
+  background-color:#2c5aa0;
+  padding: 8.5px;
+  color: #f3efef;
+  font-size: 16px;
+  border-radius: 20px;
+  text-decoration: none;
+  transition: 1.2s;
+}
+#form a:hover,
+button:hover{
+  box-shadow:  0px 1px 9px rgb(28, 19, 41);
+   background-color: rgb(66, 77, 134);
+color: whitesmoke;
+
+}
+#form a{
+  gap: 10px;
+
+}
+
+@media screen and (max-width : 400px){
+  #form {
+    display: block;
+    
+}
+ #form a,input{
+    display: block;
+    padding: 8px;
+}}
+@media screen and (max-width : 284px){
+form {
+  display: grid;
+      grid-template-columns: 1fr;
+        grid-template-rows: 1fr ;
+   grid-template-areas: 
+  "i1" 
+  "i2"
+  "bt"
+  "a1" 
+  "a2";
+   }
+  }

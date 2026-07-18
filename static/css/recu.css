@@ -1,0 +1,273 @@
+* {
+    box-sizing: border-box;
+    border-radius: 10px;
+}
+
+.page-recus {
+    width: 100%;
+    min-height: 100vh;
+    padding: 32px;
+    background: #f8fafc;
+    font-family: Arial, sans-serif;
+    color: #1f2937;
+}
+
+.titre-page {
+    margin-bottom: 24px;
+}
+
+.titre-page h2 {
+    font-size: 26px;
+    margin-bottom: 8px;
+    color: #111827;
+}
+
+.titre-page p {
+    font-size: 14px;
+    color: #6b7280;
+}
+
+/* Barre recherche + filtres */
+
+.barre-filtres {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 18px;
+    margin-bottom: 24px;
+}
+
+.zone-recherche {
+    flex: 1;
+}
+
+.zone-recherche input {
+    width: 100%;
+    max-width: 420px;
+    padding: 13px 16px;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    outline: none;
+    font-size: 14px;
+    background: white;
+}
+
+.zone-recherche input:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+.zone-selects {
+    display: flex;
+    gap: 12px;
+}
+
+.zone-selects select {
+    padding: 12px 14px;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    outline: none;
+    background: white;
+    color: #374151;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.zone-selects select:focus {
+    border-color: #2563eb;
+}
+
+/* Tableau */
+
+.table-recus {
+    background: white;
+    border-radius: 16px;
+    padding: 8px 0;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+    overflow-x: auto;
+}
+
+.table-recus table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 900px;
+}
+
+.table-recus thead {
+    background: #ffffff;
+}
+
+.table-recus th {
+    text-align: left;
+    padding: 18px 22px;
+    font-size: 13px;
+    color: #6b7280;
+    font-weight: 700;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.table-recus td {
+    padding: 18px 22px;
+    font-size: 14px;
+    color: #374151;
+    border-bottom: 1px solid #f1f5f9;
+    vertical-align: middle;
+}
+
+.table-recus tbody tr:hover {
+    background: #f9fafb;
+}
+
+.file-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 8px;
+    font-size: 18px;
+}
+
+.sender-icon {
+    margin-right: 8px;
+}
+
+/* Boutons action */
+
+.action-buttons {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.btn-download {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 9px 13px;
+    border: 1px solid #dbeafe;
+    border-radius: 8px;
+    color: #2563eb;
+    background: #eff6ff;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.2s ease;
+}
+
+.btn-download:hover {
+    background: #dbeafe;
+    border-color: #bfdbfe;
+}
+
+.btn-download::before {
+    content: "⬇";
+    margin-right: 6px;
+    font-size: 13px;
+}
+
+.btn-view {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    background: white;
+    color: #6b7280;
+    text-decoration: none;
+    transition: 0.2s ease;
+}
+
+.btn-view:hover {
+    background: #f3f4f6;
+    color: #111827;
+}
+
+/* Message vide */
+
+.etat-vide {
+    padding: 24px;
+    text-align: center;
+    color: #6b7280;
+    font-size: 14px;
+}
+
+/* Pagination */
+
+.pagination-recus {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 22px;
+    color: #6b7280;
+    font-size: 14px;
+}
+
+.pagination-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.pagination-actions button {
+    padding: 9px 14px;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    background: white;
+    color: #374151;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.pagination-actions button:hover:not(:disabled) {
+    background: #f3f4f6;
+}
+
+.pagination-actions button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+#currentPageNumber {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 36px;
+    height: 36px;
+    border-radius: 8px;
+    background: #2563eb;
+    color: white;
+    font-weight: 700;
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+    .page-recus {
+        padding: 20px;
+    }
+
+    .barre-filtres {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .zone-recherche input {
+        max-width: 100%;
+    }
+
+    .zone-selects {
+        width: 100%;
+        flex-direction: column;
+    }
+
+    .zone-selects select {
+        width: 100%;
+    }
+
+    .pagination-recus {
+        flex-direction: column;
+        gap: 14px;
+        align-items: flex-start;
+    }
+}

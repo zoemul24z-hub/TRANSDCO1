@@ -1,0 +1,183 @@
+.page-envoyes {
+    padding: 30px;
+}
+
+.titre-page h2,
+.anciens-envois h2 {
+    margin-bottom: 5px;
+}
+
+.titre-page p,
+.anciens-envois p {
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.bloc-envoi {
+    display: grid;
+    grid-template-columns: 1fr 1.7fr;
+    gap: 35px;
+    margin-bottom: 45px;
+}
+
+.titre-champ {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.drop-zone {
+    border: 2px dashed #d5d9e2;
+    border-radius: 12px;
+    padding: 35px;
+    text-align: center;
+    background: #fff;
+}
+
+.drop-zone.drag-over {
+    border-color: #2563eb;
+    background: #eef4ff;
+}
+
+.icone-upload {
+    font-size: 35px;
+    color: #2563eb;
+}
+
+.drop-zone button,
+.btn-secondaire {
+    border: 1px solid #2563eb;
+    background: white;
+    color: #2563eb;
+    padding: 10px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.file-summary {
+    margin-top: 10px;
+    font-size: 14px;
+    color: #d2c0c0;
+}
+
+.infos-fichier {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    color: #dcd0d0;
+    margin-top: 10px;
+}
+
+.zone-infos select {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #d5d9e2;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.message-label {
+    margin-top: 10px;
+}
+
+.message-box {
+    position: relative;
+}
+
+.message-box textarea {
+    width: 100%;
+    height: 120px;
+    padding: 14px;
+    border: 1px solid #d5d9e2;
+    border-radius: 8px;
+    resize: none;
+}
+
+#charCount {
+    position: absolute;
+    right: 12px;
+    bottom: 10px;
+    font-size: 12px;
+    color: #555;
+}
+
+.actions-envoi {
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.btn-principal {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 12px 45px;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.anciens-envois table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+.anciens-envois th,
+.anciens-envois td {
+    text-align: left;
+    padding: 14px;
+    border-bottom: 1px solid #eee;
+}
+
+.anciens-envois th {
+    color: #555;
+    font-size: 14px;
+}
+
+.file-icon {
+    margin-right: 8px;
+}
+
+.badge-envoye {
+    background: #e8f8ef;
+    color: #15803d;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+.success {
+    color: green;
+    margin-top: 10px;
+}
+
+.error {
+    color: red;
+    margin-top: 10px;
+}
+
+.etat-vide {
+    color: #777;
+    margin-top: 20px;
+}
+
+@media screen and (max-width: 900px) {
+    .bloc-envoi {
+        grid-template-columns: 1fr;
+    }
+
+    .infos-fichier {
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .actions-envoi {
+        flex-direction: column;
+    }
+
+    .btn-principal,
+    .btn-secondaire {
+        width: 100%;
+    }
+}

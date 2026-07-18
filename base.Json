@@ -1,0 +1,187 @@
+{
+  "entreprises": [
+    {
+      "NomE": "ZANDCO",
+      "OBSOE": "vente des boissons",
+      "CodeTransdoc": "AAA-010-547-ENTREPRISE",
+      "NumIdF": "01-12-861895A",
+      "AdSS": "kinshasa gombe av.du commerce 13 porte",
+      "DEE": "3",
+      "RCCM": "CD/KIN/RCCM/23-B-00125",
+      "NTel": "+243810000001",
+      "FJE": "SARL",
+      "NTVA": "TVA-001-2026",
+      "Email": "contact@zandco.cd"
+    },
+    {
+      "NomE": "KONGO LOGISTICS",
+      "OBSOE": "Transport et logistique",
+      "CodeTransdoc": "CCC-030-549-ENTREPRISE",
+      "NumIdF": "01-99-112233C",
+      "AdSS": "Kinshasa, Barumbu, Av. Kabambare n°45",
+      "DEE": "8",
+      "RCCM": "CD/KIN/RCCM/22-B-00890",
+      "NTel": "+243830000003",
+      "FJE": "SARL",
+      "NTVA": "TVA-003-2026",
+      "Email": "contact@kongologistics.cd"
+    },
+    {
+      "NomE": "qazedfrghjkl",
+      "OBSOE": "SDFGHJKLZERTYUIKZEDFGH7UIK RGTHJKL VBN?",
+      "CodeTransdoc": "AAA-452-452-ZERTYUIYU",
+      "NumIdF": "12-2-789856S",
+      "AdSS": "dsfghjk;l dxfghjk hn fgthyujkilom",
+      "DEE": "16",
+      "RCCM": "CD/KIN/RCCM/12-A-52698",
+      "NTel": "243895246751",
+      "FJE": "SA",
+      "NTVA": "CD1236985",
+      "Email": "caroline.muanda@ce.church"
+    },
+    {
+      "NomE": "kinexport",
+      "OBSOE": "SDFGHEDFGH7UIK RGTHJKL VBN?",
+      "CodeTransdoc": "AAA-452-452-ZUIYU",
+      "NumIdF": "12-2-789823S",
+      "AdSS": "kinshasa",
+      "DEE": "6",
+      "RCCM": "CD/KIN/RCCM/12-A-52685",
+      "NTel": "243871246751",
+      "FJE": "SArl",
+      "NTVA": "CD12369885",
+      "Email": "croline.muda@ce.chrch"
+    },
+    {
+      "NomE": "sqdfghj,k",
+      "OBSOE": "dcfghjkl",
+      "CodeTransdoc": "QSD-012-514-QSDFGHJ",
+      "NumIdF": "00-0-000000L",
+      "AdSS": "DFGHJKLM",
+      "DEE": "26",
+      "RCCM": "CD/KIN/RCCM/45-Q-45123",
+      "NTel": "243850456963",
+      "FJE": "SA",
+      "NTVA": "CD1214566",
+      "Email": "qsdfghjk@gmail.com"
+    },
+    {
+      "NomE": "zafgh",
+      "OBSOE": "defghyjkl",
+      "CodeTransdoc": "AAA-782-561-OLPMJV",
+      "NumIdF": "12-2-987823S",
+      "AdSS": "QSDFGHJKL",
+      "DEE": "3",
+      "RCCM": "CD/KIN/RCCM/12-B-63685",
+      "NTel": "243872396751",
+      "FJE": "SA",
+      "NTVA": "CD12396885",
+      "Email": "crine.muda@ce.chrch"
+    }
+  ],
+  "institutions": [
+    {
+      "DOff": "Direction Générale des Services Administratifs Publics",
+      "TYDI": "Institution publique administrative",
+      "CodeTransdoc": "DGSA-020-547-INSTITUTION",
+      "NumII": "INST-PUB-2026-0001",
+      "ADI": "Boulevard du 30 Juin, Immeuble Administratif Central, Commune de la Gombe, Kinshasa, RDC",
+      "TAdm": "Ministère de la Fonction Publique",
+      "NumComTP": "100245789632",
+      "NumTel": "+243 825 018 157",
+      "NumFisc": "NIF : 01-9-458732B",
+      "Email": "contact.dgsa@transdoc.cd"
+    },
+    {
+      "DOff": "Agence Nationale de Gestion des Archives Publiques",
+      "TYDI": "Établissement public",
+      "CodeTransdoc": "ANGA-125-908-INSTITUTION",
+      "NumII": "INST-PUB-2026-0002",
+      "ADI": "Avenue Colonel Ebeya, Quartier Administratif, Commune de la Gombe, Kinshasa, RDC",
+      "TAdm": "Ministère de l’Intérieur, Sécurité et Affaires Coutumières",
+      "NumComTP": "100874563219",
+      "NumTel": "+243 976 913 946",
+      "NumFisc": "NIF : 02-4-783921C",
+      "Email": "archives.publiques@transdoc.cd"
+    },
+    {
+      "DOff": "\"Office National de Modernisation Administrative",
+      "TYDI": "Office public",
+      "CodeTransdoc": "ONMA-330-672-INSTITUTION",
+      "NumII": "INST-PUB-2026-0003",
+      "ADI": "Avenue de la Justice, Quartier Royal, Commune de la Gombe, Kinshasa, RDC",
+      "TAdm": "Ministère du Plan",
+      "NumComTP": "100639845721",
+      "NumTel": "243811931583",
+      "NumFisc": "NIF : 03-7-692845D",
+      "Email": "publiques@transdoc.cd"
+    },
+    {
+      "DOff": "\"Office National de  Administrative",
+      "TYDI": "Office des routes",
+      "CodeTransdoc": "ONMA-340-982-INSTITUTION",
+      "NumII": "INST-PUB-2026-0203",
+      "ADI": "Avenue de la Justice, Quartier Royal, Commune de la Gombe, Kinshasa, RDC",
+      "TAdm": "Ministère du Programme",
+      "NumComTP": "100939875721",
+      "NumTel": "243811981573",
+      "NumFisc": "NIF : 03-7-652845A",
+      "Email": "archives.@transdoc.cd"
+    },
+    {
+      "DOff": "Institut National des Statistiques et Données Publiques",
+      "TYDI": "Institut public",
+      "CodeTransdoc": "INSD-441-829-INSTITUTION",
+      "NumII": "INST-PUB-2026-0004",
+      "ADI": "Avenue Tombalbaye, Quartier Administratif, Commune de la Gombe, Kinshasa, RDC",
+      "TAdm": "Ministère du Budget",
+      "NumComTP": "100958472631",
+      "NumTel": "243899245730",
+      "NumFisc": "NIF : 04-2-837519E",
+      "Email":  "nullarchives.publiques@transdoc.cd"
+    }
+  ],
+  "sent": [
+    {
+      "id": "20260615185148572349",
+      "sender": "ZANDCO",
+      "senderType": "entreprise",
+      "destinataire": "\"Office National de Modernisation Administrative",
+      "message": "xcvbn,;:cvbgnhj,k;l:!mfgbn,;",
+      "fileName": "etat_financier_fictif_specimen.pdf",
+      "fileSize": 8721,
+      "fileSizeLabel": "9 Ko",
+      "fileUrl": "/static/uploads/draft_20260615171644753726_etat_financier_fictif_specimen.pdf",
+      "sentAt": "15/06/2026 à 18:51",
+      "status": "Envoyé"
+    }
+  ],
+  "drafts": [
+    {
+      "id": "20260615165229646192",
+      "sender": "ZANDCO",
+      "senderType": "entreprise",
+      "destinataire": "\"Office National de Modernisation Administrative",
+      "message": "dfghjklmù!:;,njbvc",
+      "fileName": "etat_financier_fictif_specimen.pdf",
+      "fileSize": 8721,
+      "fileSizeLabel": "9 Ko",
+      "fileUrl": "/static/uploads/draft_20260615165229646192_etat_financier_fictif_specimen.pdf",
+      "savedAt": "15/06/2026 à 16:52",
+      "status": "Brouillon"
+    },
+    {
+      "id": "20260615170640006048",
+      "sender": "ZANDCO",
+      "senderType": "entreprise",
+      "destinataire": "\"Office National de Modernisation Administrative",
+      "message": "dfghjkdfghj",
+      "fileName": "etat_financier_fictif_specimen.pdf",
+      "fileSize": 8721,
+      "fileSizeLabel": "9 Ko",
+      "fileUrl": "/static/uploads/draft_20260615170640006048_etat_financier_fictif_specimen.pdf",
+      "savedAt": "15/06/2026 à 17:06",
+      "status": "Brouillon"
+    }
+  ]
+}

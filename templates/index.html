@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Plateforme d'envoi et de réception de documents comptables">
+  <meta name="author" content="Mulamba zoé"> 
+  <link rel="stylesheet" href="/static/css/style.css">
+  <title>Transdoc</title>
+
+</head>
+
+<body>
+  <div id="page1">
+
+    <h1>Bienvenu(e) sur Transdoc</h1>
+    <h2>La plateforme où vous envoyez et recevez des documents entre les institutions et les entreprises
+      <br />en toute sécurité de façon rapide sans se déplacer
+    </h2>
+
+  </div>
+
+
+  <main>
+    <div id="page2">
+      <span id="rectangle1"></span>
+
+      <form id="form">
+        <h3>connectez-vous pour accéder à votre compte!!</h3><br>
+        <div id="col">
+          <input type="text" id="EmailNom" name="EmailNom" placeholder="Email ou Nom" required>
+
+        </div>
+
+        <div id="col">
+          <input name="CodeTransdoc" type="password" id="CodeTransdoc" placeholder=" CodeTransdoc" required>
+          <br>
+
+        </div>
+
+        <button type="submit">Se connecter</button>
+
+        <div class="btn-choice">
+          <p id="message"></p>
+          <h3>vous n'avez pas encore de compte ?<br> <br>Enregistrez-vous en tant que : </h3>
+          <br>
+          <a href="/inscriptionE">Entreprise</a>
+          <a href="/inscriptionI">Institution publique</a>
+        </div>
+    </div>
+    </form>
+
+  </main>
+  <footer id="rectangle2"> </footer>
+
+  <script src="/static/js/script.js"></script>
+</body>
+
+</html>

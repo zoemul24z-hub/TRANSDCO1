@@ -1,0 +1,94 @@
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Plateforme d'envoi et de réception de documents comptables">
+    <meta name="author" content="Mulamba zoé">
+    <title>Transdoc-Création de compte d'Institution Publique</title>
+    <link rel="stylesheet" href="/static/css/ip.css">
+</head>
+<body>
+ 
+       
+<form id="formI"> 
+   <h2>Création de compte pour une institution </h2>          
+  <p>Nous vous prions de remplir les différentes données :</p> 
+<div class="colonne">
+  <!-- 1 -->
+  <div class="col">
+    <label id="DénominationOfficielle">Dénomination officielle</label>
+    <textarea id="DOff" required></textarea>
+  </div>
+
+  <!-- 2 -->
+  <div class="col">
+    <label id="TypesDinstitution">Types d'institution</label>
+    <input type="text" id="TYDI" required>
+  </div>
+ <!-- 3 -->
+  <div class="col">
+    <label id="codeTRANSDOC">code TRANSDOC</label>
+    <input id="CodeTransdoc" placeholder="AAAA-020-547-INSTITUTION"
+    required>
+  </div>
+  <!-- 4 -->
+  <div class="col">
+    <label id="NuméroDidentificationInstitutionnel">Numéro d'identification institutionnel</label>
+    <input id="NumII"  placeholder="NIF : 00-0-000000A"
+    required>
+  </div>
+
+  <!-- 5 -->
+  <div class="col">
+    <label id="AdresseDelinstitution">Adresse de l'institution</label>
+    <textarea id="ADI"
+    rows="4" 
+    required ></textarea>
+  </div>
+
+  <!-- 6 -->
+  <div class="col">
+    <label id="TutelleAdministrative">Tutelle administrative</label>
+    <input id="TAdm" type="text" required>
+  </div>
+
+ <!-- 7 -->
+  <div class="col">
+    <label id="NuméroDeCompteDuTrésorPublic">Numéro de compte du trésor public</label>
+    <input id="NumComTP"
+      type="number" 
+      required>
+  </div>
+
+   <!-- 8 -->
+  <div class="col">
+    <label id="NuméroDeTéléphone">Numéro de Téléphone</label>
+    <input id="NumTel" type="number" 
+    placeholder="+243 000 000 000" 
+    required>
+  </div>
+
+  <!-- 9 -->
+ <div class="col">
+    <label id="NuméroFiscal">Numéro fiscal</label>
+    <textarea id="NumFisc" placeholder="NIF : 00-0-000000A" 
+    required></textarea>
+    
+  </div>
+
+  <!-- 10 --> 
+ <div class="col">
+    <label id="Email">Email</label>
+    <input id="Email"
+     placeholder="transdoc@gmail.com"
+    required>
+    
+  </div> 
+</div>
+<p id="message"></p>
+<a href="general.html"><button class="btn-oval" type="bouton">Créer le compte</button></a>
+
+<script src="/static/js/ip.js"></script>
+</form> 
+</body>
+</html>

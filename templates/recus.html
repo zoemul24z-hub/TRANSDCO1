@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Plateforme d'envoi et de réception de documents comptables">
+    <meta name="author" content="Mulamba zoé"> 
+    <link rel="stylesheet" href="/static/css/recu.css">
+    <title>TRANSDOC - Messages Reçus</title>
+</head>
+<body>
+    <main class="page-recus">
+
+        <section class="titre-page">
+            <h2>Documents reçus</h2>
+            <p>Consultez, ouvrez et téléchargez les documents reçus.</p>
+        </section>
+
+        <section class="barre-filtres">
+
+            <div class="zone-recherche">
+                <input 
+                    type="text" 
+                    id="searchInput" 
+                    placeholder="Rechercher un document..."
+                >
+            </div>
+
+            <div class="zone-selects">
+                <select id="dateFilter">
+                    <option value="all">Toutes les dates</option>
+                    <option value="today">Aujourd'hui</option>
+                    <option value="7days">7 derniers jours</option>
+                    <option value="30days">30 derniers jours</option>
+                </select>
+
+                <select id="sortFilter">
+                    <option value="recent">Trier par : Plus récent</option>
+                    <option value="old">Trier par : Plus ancien</option>
+                </select>
+            </div>
+
+        </section>
+
+        <section class="table-recus">
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Fichier</th>
+                        <th>Expéditeur</th>
+                        <th>Objet / Message</th>
+                        <th>Date de réception</th>
+                        <th>Taille</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+
+                <tbody id="receivedTableBody">
+                </tbody>
+            </table>
+
+            <p id="noReceivedMessage" class="etat-vide"></p>
+
+        </section>
+
+        <section class="pagination-recus">
+            <p id="receivedCountInfo"></p>
+
+            <div class="pagination-actions">
+                <button type="button" id="previousPageBtn">
+                    Précédent
+                </button>
+
+                <span id="currentPageNumber">1</span>
+
+                <button type="button" id="nextPageBtn">
+                    Suivant
+                </button>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="/static/js/recus.js"></script>
+</body>
+</html>
